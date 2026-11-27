@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проста форма-анкета</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 720px;
+      margin: 24px auto;
+      padding: 0 16px;
+      color: #111111;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    fieldset {
+      border: 1px solid #9e9e9e;
+      margin-bottom: 18px;
+      padding: 12px 16px 16px;
+    }
+
+    legend {
+      padding: 0 6px;
+    }
+
+    .row {
+      margin-bottom: 10px;
+    }
+
+    .row:last-child {
+      margin-bottom: 0;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select {
+      padding: 4px 8px;
+      border: 1px solid #9e9e9e;
+      border-radius: 2px;
+      font-size: 14px;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 75px;
+      padding: 8px;
+      border: 1px solid #9e9e9e;
+      border-radius: 2px;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      box-sizing: border-box;
+      margin-bottom: 12px;
+      resize: vertical;
+    }
+
+    button[type="submit"] {
+      padding: 5px 12px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Проста форма-анкета</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Заповніть ваші данні</legend>
+
+      <div class="row">
+        <label for="first-name">Ваше ім'я:</label>
+        <input id="first-name" name="first_name" type="text" placeholder="Введіть своє ім'я">
+      </div>
+
+      <div class="row">
+        <label for="last-name">Ваше прізвище:</label>
+        <input id="last-name" name="last_name" type="text" placeholder="Введіть своє прізвище">
+      </div>
+
+      <div class="row">
+        <label for="email">Електронна пошта:</label>
+        <input id="email" name="email" type="email" placeholder="Email">
+      </div>
+
+      <div class="row">
+        <label for="phone">Телефон:</label>
+        <input id="phone" name="phone" type="tel" placeholder="Номер телефону">
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Данні про ваш курс</legend>
+
+      <div class="row">
+        <label for="course">Оберіть ваш курс</label>
+        <select id="course" name="course">
+          <option value="" selected disabled>Оберіть ваш курс</option>
+          <option value="front-end-basic">Front-end Basic</option>
+          <option value="front-end-pro">Front-end Pro</option>
+          <option value="react-js">React JS</option>
+          <option value="node-js">Node JS</option>
+        </select>
+      </div>
+
+      <div class="row">
+        <div>Чи виконуєте ви домашнє завдання?</div>
+        <div>
+          <label>
+            <input type="radio" name="homework" value="yes">
+            Так, виконую
+          </label>
+        </div>
+        <div>
+          <label>
+            <input type="radio" name="homework" value="no">
+            Ні, не встигаю
+          </label>
+        </div>
+      </div>
+
+      <div class="row">
+        <div>Додаткова інформація:</div>
+        <div>
+          <label>
+            <input type="checkbox" name="extra_info" value="continue">
+            Буду продовжувати навчання
+          </label>
+        </div>
+        <div>
+          <label>
+            <input type="checkbox" name="extra_info" value="english">
+            Додатково вивчаю англійську мову
+          </label>
+        </div>
+      </div>
+    </fieldset>
+
+    <textarea name="comment" placeholder="Comment"></textarea>
+
+    <button type="submit">Зберегти відповідь</button>
+  </form>
+</body>
+</html>
