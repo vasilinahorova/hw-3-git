@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design and layout</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #727272;
+      background-color: #ffffff;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Hero / Header */
+    .hero {
+      background-color: #eef1f4;
+      padding: 48px 0 120px;
+    }
+
+    .nav {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      margin-bottom: 110px;
+    }
+
+    .nav a {
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      color: #222222;
+      text-transform: uppercase;
+    }
+
+    .nav a.active {
+      color: #34547a;
+      font-weight: bold;
+    }
+
+    .hero-content {
+      max-width: 540px;
+    }
+
+    .hero-content h1 {
+      font-size: 42px;
+      color: #111111;
+      margin-bottom: 24px;
+      line-height: 1.2;
+    }
+
+    .hero-content p {
+      margin-bottom: 36px;
+      font-size: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #34547a;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 18px 34px;
+    }
+
+    /* About me */
+    .about {
+      padding: 100px 0;
+      text-align: center;
+      background-color: #ffffff;
+    }
+
+    .section-title {
+      font-size: 28px;
+      color: #111111;
+      margin-bottom: 24px;
+    }
+
+    .section-text {
+      max-width: 540px;
+      margin: 0 auto;
+      font-size: 15px;
+    }
+
+    /* Stats */
+    .stats {
+      background-color: #34547a;
+      color: #ffffff;
+      padding: 72px 0;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 24px;
+      text-align: left;
+    }
+
+    .stat-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .stat-icon {
+      font-size: 28px;
+      line-height: 1;
+    }
+
+    .stat-number {
+      font-size: 18px;
+      font-weight: bold;
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    /* How do I work */
+    .process {
+      background-color: #eef1f4;
+      padding: 100px 0;
+      text-align: center;
+    }
+
+    .process .section-text {
+      margin-bottom: 52px;
+    }
+
+    .video-box {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: #14181d;
+      overflow: hidden;
+    }
+
+    .video-box img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 76px;
+      height: 76px;
+      border: none;
+      border-radius: 50%;
+      background-color: #ffffff;
+      color: #111111;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: #34547a;
+      color: #ffffff;
+      padding: 44px 0;
+    }
+
+    .footer-author {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      opacity: 0.85;
+    }
+
+    @media (max-width: 900px) {
+      .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-content h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <nav class="nav">
+        <a href="#" class="active">Homepage</a>
+        <a href="#about">About author</a>
+        <a href="#works">Works</a>
+        <a href="#process">Process</a>
+        <a href="#contacts">Contacts</a>
+      </nav>
+
+      <div class="hero-content">
+        <h1>Design and layout</h1>
+        <p>Lorem Ipsum is fish text often used in print and web design. Lorem Ipsum has been the standard "fish" for Latin texts since the early 16th century.</p>
+        <a href="#contacts" class="btn">Write me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+        <p class="section-text">About meLorem Ipsum is fish text often used in print and web design. Lorem Ipsum has been the standard "fish" for Latin texts since the early 16th century.</p>
+      </div>
+    </section>
+
+    <section id="works" class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-icon">🧾</span>
+            <div>
+              <div class="stat-number">40+</div>
+              <div class="stat-label">projects</div>
+            </div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">🧾</span>
+            <div>
+              <div class="stat-number">40+</div>
+              <div class="stat-label">projects</div>
+            </div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">🧾</span>
+            <div>
+              <div class="stat-number">40+</div>
+              <div class="stat-label">projects</div>
+            </div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">🧾</span>
+            <div>
+              <div class="stat-number">40+</div>
+              <div class="stat-label">projects</div>
+            </div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">🧾</span>
+            <div>
+              <div class="stat-number">40+</div>
+              <div class="stat-label">projects</div>
+            </div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">🧾</span>
+            <div>
+              <div class="stat-number">40+</div>
+              <div class="stat-label">projects</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="process">
+      <div class="container">
+        <h2 class="section-title">How do I work</h2>
+        <p class="section-text">Lorem Ipsum is fish text often used in print and web design. Lorem Ipsum has been the standard "fish" for Latin texts since the early 16th century.</p>
+
+        <div class="video-box">
+          <img src="VIDEO section _How do I work_.png" alt="How do I work preview">
+          <button type="button" class="play-btn" aria-label="Play video">▶</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="footer">
+    <div class="container">
+      <div class="footer-author">John Smith</div>
+      <div class="footer-copy">(c) 2019. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
